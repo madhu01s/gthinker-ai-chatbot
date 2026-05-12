@@ -1,0 +1,10 @@
+venv/
+venv312/
+gthinker_env/
+__pycache__/
+.env
+uploads/
+static/generated/
+*.pyc
+*.db
+*.log
