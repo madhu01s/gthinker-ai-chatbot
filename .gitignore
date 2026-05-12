@@ -8,3 +8,5 @@ static/generated/
 *.pyc
 *.db
 *.log
+*.whl
+*.exe
